@@ -1,0 +1,22 @@
+newmtl OriginalPBR
+Kd 1.0 1.0 1.0
+Ka 0 0 0
+Ks .05 .05 .05
+Ns 10
+map_Kd texture_pbr_20250901.png
+map_Bump texture_pbr_20250901_normal.png
+
+newmtl NewSleeves
+Kd .12 .13 .16
+Ka 0 0 0
+Ks .02 .02 .02
+Ns 8
+map_Kd jacket_sleeves.png
+
+newmtl NewHands
+Kd 1.0 1.0 1.0
+Ka 0 0 0
+Ks .02 .02 .02
+Ns 4
+map_Kd skin_hands.png
+
